@@ -899,6 +899,10 @@ $script:Strings = @{
             zh = "────  ──────  ─────────────────  ────────────"
             en = "────  ──────  ─────────────────  ────────────"
         }
+        TableRow = @{
+            zh = "{0}"
+            en = "{0}"
+        }
         SelectedDevDrive = @{
             zh = "✅ 已选择 Dev Drive：{0}"
             en = "✅ Selected Dev Drive: {0}"
